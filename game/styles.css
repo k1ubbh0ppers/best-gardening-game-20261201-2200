@@ -1,0 +1,45 @@
+/* Verdant Acres — page chrome only; the whole game is drawn on the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2e4a2f;
+  height: 100%;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+#stage {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 30%, #3c5f3e 0%, #2e4a2f 70%);
+}
+
+#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  max-height: 100vh;
+  aspect-ratio: 1280 / 800;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  background: #8ec9e8;
+  touch-action: manipulation;
+}
+
+#fallback {
+  color: #fff8e7;
+  text-align: center;
+  padding: 40px;
+}
+
+#fallback h1 {
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+#fallback p {
+  font-size: 16px;
+  opacity: 0.9;
+}
